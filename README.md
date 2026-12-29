@@ -2,6 +2,8 @@
 
 A lightweight, modern, bilingual (**English / Persian**) DLL Injector for **Minecraft Bedrock Edition** on Windows.
 
+<p align="center"><img src="screenshot.png" alt="Bedrock Injector UI" width="460" /></p>
+
 ## Features
 - **Launch & Inject:** Detects if Minecraft is closed and launches it via `minecraft://` before injecting.
 - **Auto-Inject with Delay:** Configurable countdown delay (0–15s) with a smooth progress bar.
