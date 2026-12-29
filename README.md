@@ -17,4 +17,4 @@ A lightweight, modern, bilingual (**English / Persian**) DLL Injector for **Mine
 
 ## Links
 - **Telegram Channel:** [@Bedrock_DLL_Injector](https://t.me/Bedrock_DLL_Injector)
-- **Developer:** [@lfname](https://t.me/lfname)
+
