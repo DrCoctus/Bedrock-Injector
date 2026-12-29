@@ -1,0 +1,20 @@
+<Window x:Class="BedrockInjector.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Title="Bedrock Injector"
+        Width="294"
+        Height="172"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        UseLayoutRounding="True"
+        Background="#101319"
+        WindowStartupLocation="CenterScreen"
+        Icon="Assets/app.ico">
+
+    <Grid Background="#101319">
+        <wv2:WebView2 x:Name="WebView"
+                      HorizontalAlignment="Stretch"
+                      VerticalAlignment="Stretch" />
+    </Grid>
+</Window>
