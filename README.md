@@ -1,2 +1,20 @@
-# Bedrock-Injector
-A lightweight, modern DLL Injector for Minecraft Bedrock Edition (Windows).
+# Bedrock Injector
+
+A lightweight, modern, bilingual (**English / Persian**) DLL Injector for **Minecraft Bedrock Edition** on Windows.
+
+## Features
+- **Launch & Inject:** Detects if Minecraft is closed and launches it via `minecraft://` before injecting.
+- **Auto-Inject with Delay:** Configurable countdown delay (0–15s) with a smooth progress bar.
+- **Recent DLLs:** Quick dropdown list saving your last 5 used `.dll` files.
+- **Drag & Drop:** Clean Glass Sheet overlay for dropping `.dll` files directly onto the window.
+- **Offline Fonts & Themes:** Embedded English & Persian (`Vazirmatn`) fonts, 4 dark accent themes, and subtle UI sounds.
+- **Portable:** Single-file `.exe` build using .NET 8 (WPF + WebView2).
+
+## How to Build
+1. Clone or download this repository.
+2. Run `Build-Portable.bat` (or `Build-Lite.bat` for a lighter build).
+3. Find your executable in the `Output` folder.
+
+## Links
+- **Telegram Channel:** [@Bedrock_DLL_Injector](https://t.me/Bedrock_DLL_Injector)
+- **Developer:** [@lfname](https://t.me/lfname)
