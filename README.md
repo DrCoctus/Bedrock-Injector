@@ -13,8 +13,8 @@ A lightweight, modern, bilingual (**English / Persian**) DLL Injector for **Mine
 ## How to Build
 1. Clone or download this repository.
 2. Run `Build-Portable.bat` (or `Build-Lite.bat` for a lighter build).
-3. Find your executable in the `Output` folder.
-
+3. Find your executable in the `publish` folder (`publish-lite` for the lite build).
+   
 ## Links
 - **Telegram Channel:** [@Bedrock_DLL_Injector](https://t.me/Bedrock_DLL_Injector)
 
